@@ -1,0 +1,18 @@
+# Datasets (large files, download separately from Kaggle)
+IMDB Dataset.csv
+reviews_cleaned.csv
+reviews_raw.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
